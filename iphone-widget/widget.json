@@ -1,0 +1,29 @@
+{
+  "skill": "f578aba9.0aedb02e",
+  "harness": "1.1",
+  "name": "OVC Club To-dos",
+  "prompt": "A nicer iPhone widget for the volleyball club app, for the admins: see our to-dos, add new to-dos and click what we've done. Y2K Liquid Glass style: ultra-translucent frosted acrylic, 1px crisp white inner highlight along the top and left edges like glossy early-2000s translucent plastics (iMac G3, Aqua UI). White, turquoise and navy blue of OVC, with the club logo PNG at the top left. Gray volleyballs, bigger than the old rings, as ticks: a tap turns one fluo green, moves the to-do to the bottom and records the date completed. Edit a to-do: make it mine or allocate it to a person. See all the to-dos in the list, as in the first version, claim one, and move with arrows between My to-dos and All to-dos. Done this week is a green cup with the number of tasks completed in navy in the middle. Font Optima or Bahnschrift. A lighter, more transparent turquoise, like a transparent post-it on the wallpaper, as Apple does it. After liquid glass design references: frosted capsules with a crisp bright rim over a glowing ground. The ticks are the gray volleyball of the person's own picture, bright opaque fluo green when done. The OVC logo stays at the top, smaller.",
+  "look": {
+    "level": 3,
+    "style": "Liquid glass capsules",
+    "idea": "Every club to-do, what is mine",
+    "hero": "The to-dos, each a glass capsule with a ball",
+    "archetype": "color-coded list",
+    "palette": "white, turquoise and navy light, fluo green",
+    "type": "condensed standard, 15 semibold"
+  },
+  "hosts": [
+    "volleyball-signup.vercel.app"
+  ],
+  "location": false,
+  "settings": [],
+  "input": true,
+  "connector": null,
+  "updates": [
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 1440
+    }
+  ]
+}
